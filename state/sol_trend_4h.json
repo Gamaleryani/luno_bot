@@ -1,10 +1,11 @@
 {
-  "balance": 90.39299574324747,
-  "position": null,
+  "balance": 52.05469574324747,
+  "position": {
+    "entry_price": 300.79,
+    "size_myr": 38.3,
+    "size_units": 0.1273313607500249,
+    "entry_timestamp": 1796094821.8138235
+  },
   "manual_hold": false,
-  "dip_watch": {
-    "exit_price": 285.7,
-    "exit_timestamp": 1795549397.764727,
-    "lowest_since_exit": 279.03
-  }
+  "dip_watch": null
 }
