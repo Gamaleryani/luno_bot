@@ -21,3 +21,4 @@ timestamp,action,price,balance,regime,reason
 2026-11-20T16:49:07.865477+00:00,BUY,248000.0,61.29306509916384,ranging,3 bullish / 1 bearish votes (need 3) in ranging regime
 2026-11-29T13:03:53.680225+00:00,SELL,244712.0,103.21723348077674,trending,0 bullish / 3 bearish votes (need 3) in trending regime
 2026-12-01T15:05:27.422462+00:00,BUY,253063.0,59.75381348077674,trending,3 bullish / 1 bearish votes (need 3) in trending regime
+2026-12-03T17:56:33.200641+00:00,SELL,229219.0,99.04338284105461,-,stop-loss hit: -9.4%
