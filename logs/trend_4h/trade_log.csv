@@ -22,3 +22,4 @@ timestamp,action,price,balance,regime,reason
 2026-11-29T13:03:53.680225+00:00,SELL,244712.0,103.21723348077674,trending,0 bullish / 3 bearish votes (need 3) in trending regime
 2026-12-01T15:05:27.422462+00:00,BUY,253063.0,59.75381348077674,trending,3 bullish / 1 bearish votes (need 3) in trending regime
 2026-12-03T17:56:33.200641+00:00,SELL,229219.0,99.04338284105461,-,stop-loss hit: -9.4%
+2026-12-06T13:00:12.912537+00:00,BUY,193474.0,73.3176828410546,-,"dip_reentry: 21.1% dip from exit 229219.00, RSI 29.8 turning up from oversold, lows stabilizing"
