@@ -4,7 +4,8 @@
     "entry_price": 245.05,
     "size_myr": 34.09,
     "size_units": 0.13911446643542136,
-    "entry_timestamp": 1798094800.2828352
+    "entry_timestamp": 1798094800.2828352,
+    "peak_price": 251.07
   },
   "manual_hold": false,
   "dip_watch": null
